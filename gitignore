@@ -1,7 +1,6 @@
-/vendor
-/node_modules
-/public/storage
-/storage/*.key
-/.env
-/.env.*
-/bootstrap/cache
+node_modules
+dist
+.env
+.env.*
+npm-debug.log*
+yarn-error.log*
